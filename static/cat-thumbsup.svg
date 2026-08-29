@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="140" height="140" role="img" aria-label="貓咪比讚">
+  <circle cx="100" cy="100" r="96" fill="#fff1ea"/>
+
+  <!-- tail -->
+  <path d="M150 150 Q185 140 178 105 Q174 85 155 90" fill="none" stroke="#f2a663" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- body -->
+  <ellipse cx="95" cy="150" rx="46" ry="34" fill="#f7c68b"/>
+
+  <!-- head -->
+  <circle cx="95" cy="90" r="46" fill="#f7c68b"/>
+
+  <!-- ears -->
+  <path d="M58 62 L48 24 L84 52 Z" fill="#f7c68b"/>
+  <path d="M132 62 L142 24 L106 52 Z" fill="#f7c68b"/>
+  <path d="M62 56 L56 34 L78 52 Z" fill="#ffdfb8"/>
+  <path d="M128 56 L134 34 L112 52 Z" fill="#ffdfb8"/>
+
+  <!-- face stripes -->
+  <path d="M70 66 L60 58" stroke="#e8a765" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 66 L130 58" stroke="#e8a765" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- happy closed eyes ^^ -->
+  <path d="M74 90 Q80 82 86 90" fill="none" stroke="#2a2420" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 90 Q110 82 116 90" fill="none" stroke="#2a2420" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- nose + mouth -->
+  <path d="M95 98 L90 104 Q95 110 100 104 Z" fill="#ff8a6a"/>
+  <path d="M95 104 Q95 110 88 112" fill="none" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+  <path d="M95 104 Q95 110 102 112" fill="none" stroke="#2a2420" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- whiskers -->
+  <path d="M46 92 L70 90" stroke="#2a2420" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M46 100 L70 98" stroke="#2a2420" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M144 92 L120 90" stroke="#2a2420" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+  <path d="M144 100 L120 98" stroke="#2a2420" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- blush -->
+  <circle cx="70" cy="100" r="7" fill="#ff8a6a" opacity="0.4"/>
+  <circle cx="120" cy="100" r="7" fill="#ff8a6a" opacity="0.4"/>
+
+  <!-- arm + thumbs up paw -->
+  <path d="M128 140 Q158 132 162 108" fill="none" stroke="#f7c68b" stroke-width="18" stroke-linecap="round"/>
+  <g transform="translate(162,92) rotate(-15)">
+    <rect x="-14" y="-6" width="28" height="30" rx="12" fill="#f7c68b"/>
+    <rect x="-6" y="-26" width="14" height="26" rx="7" fill="#f7c68b"/>
+  </g>
+
+  <!-- little sparkles -->
+  <path d="M40 40 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#ff6b4a" opacity="0.85"/>
+  <path d="M162 150 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#ff6b4a" opacity="0.85"/>
+</svg>

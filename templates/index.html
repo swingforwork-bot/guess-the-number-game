@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 猜數字大遊戲</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🔢 AI 猜數字大遊戲</h1>
+      <p class="subtitle">AI 心裡想了一個 {{ num_min }}~{{ num_max }} 的數字，完全沒有主題，靠你自己發明問題套線索，正負 2 都算猜中！</p>
+    </header>
+
+    <section class="panel" id="setup-panel">
+      <button id="new-game-btn">🎲 開始新遊戲</button>
+      <p id="theme-info" class="theme-info"></p>
+    </section>
+
+    <section class="panel hidden" id="game-panel">
+      <div id="chat" class="chat"></div>
+
+      <form id="ask-form" class="row">
+        <input id="question-input" type="text" placeholder="問一個天馬行空的問題……" autocomplete="off" />
+        <button type="submit">問！</button>
+      </form>
+
+      <form id="guess-form" class="row guess-row">
+        <input id="guess-input" type="number" placeholder="你猜是……？" autocomplete="off" />
+        <button type="submit">猜數字</button>
+      </form>
+
+      <p id="status-line" class="status-line"></p>
+    </section>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

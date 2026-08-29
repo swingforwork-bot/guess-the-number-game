@@ -1,0 +1,160 @@
+:root {
+  --bg: #faf7f2;
+  --panel: #ffffff;
+  --ink: #2a2420;
+  --muted: #7a7169;
+  --accent: #ff6b4a;
+  --accent-ink: #ffffff;
+  --border: #ece4da;
+  --bubble-ai: #fff1ea;
+  --bubble-user: #eef4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 560px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0 0 20px;
+  line-height: 1.5;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.05);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.theme-info {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 340px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+  padding-right: 4px;
+}
+
+.bubble {
+  padding: 10px 14px;
+  border-radius: 14px;
+  line-height: 1.5;
+  max-width: 90%;
+  white-space: pre-wrap;
+}
+
+.bubble.ai {
+  background: var(--bubble-ai);
+  align-self: flex-start;
+}
+
+.bubble.user {
+  background: var(--bubble-user);
+  align-self: flex-end;
+}
+
+.bubble.system {
+  background: transparent;
+  color: var(--muted);
+  align-self: center;
+  font-size: 0.9rem;
+}
+
+.bubble.image-bubble {
+  background: transparent;
+  align-self: center;
+  padding: 8px 0;
+}
+
+.bubble.image-bubble img {
+  display: block;
+  width: 140px;
+  height: 140px;
+  animation: pop-in 0.35s ease-out;
+}
+
+@keyframes pop-in {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.row input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.guess-row button {
+  background: var(--ink);
+}
+
+.status-line {
+  min-height: 1.2em;
+  color: var(--muted);
+  margin: 0;
+}
