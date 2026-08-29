@@ -193,4 +193,9 @@ def guess():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    # PORT 是雲端主機（例如 Render）自動指定的，本機測試時沒有設定就預設用 5000。
+    port = int(os.environ.get("PORT", 5000))
+    # 部署到雲端主機給別人連的時候，debug 模式一定要關掉（不安全），本機測試想開可以打
+    # FLASK_DEBUG=1 python3 app.py
+    debug_mode = os.environ.get("FLASK_DEBUG") == "1"
+    app.run(host="0.0.0.0", port=port, debug=debug_mode)
